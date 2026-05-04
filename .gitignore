@@ -1,0 +1,13 @@
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+.vite/
+.wwebjs_auth/
+.wwebjs_cache/
+database.sqlite
+pinglo.db
+logs/*.log
+*.mjs
+!verify_fix.mjs
